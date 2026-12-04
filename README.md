@@ -1,10 +1,12 @@
 # 🏥 AI Health Guardian
 ### Agentic AI for Chronic Disease Monitoring
 
-AI Health Guardian is an intelligent healthcare assistant that combines **Machine Learning**, **IBM watsonx.ai Foundation Models**, and **Agentic AI** to predict diabetes risk and provide personalized medical insights, lifestyle recommendations, health reminders, and AI-powered healthcare assistance.
+AI Health Guardian is an intelligent healthcare assistant that combines **Machine Learning, IBM watsonx.ai Foundation Models, and Agentic AI** to predict diabetes risk and provide personalized health insights, lifestyle recommendations, health reminders, and AI-powered healthcare assistance.
 
 ## 📌 Project Overview
+
 The application predicts a patient's diabetes risk using a trained Machine Learning model and enhances the prediction using multiple AI agents powered by **IBM watsonx.ai**.
+
 The system provides:
 
 - 🩺 Diabetes Risk Prediction
@@ -14,10 +16,10 @@ The system provides:
 - 📄 Professional PDF Health Reports
 - 📚 Patient History Tracking
 - 💬 AI Health Chat Assistant
-- 
+
 ## 🚀 Features
 
-- Machine Learning based Diabetes Prediction
+- Machine Learning-based Diabetes Prediction
 - IBM watsonx.ai Foundation Models Integration
 - Meta Llama 3.3 70B Instruct Model
 - Multi-Agent AI Architecture
@@ -31,91 +33,93 @@ The system provides:
 - Interactive AI Health Chat
 - Modern Streamlit User Interface
 
-# 🧠 Agentic AI Architecture
+## 🧠 Agentic AI Architecture
 
 The project follows a multi-agent architecture where each AI agent performs a specialized healthcare task.
 
-### Health Prediction Agent
+### 1. Health Prediction Agent
 - Predicts diabetes risk using Machine Learning.
 
-### Medical Reasoning Agent
+### 2. Medical Reasoning Agent
 - Explains prediction results.
 - Identifies important health indicators.
 - Provides AI-generated medical reasoning.
 
-### Lifestyle Planning Agent
+### 3. Lifestyle Planning Agent
 - Generates personalized diet plans.
 - Suggests exercise routines.
 - Recommends healthy lifestyle improvements.
 
-### Reminder Agent
+### 4. Reminder Agent
 - Generates daily healthcare reminders.
 - Suggests routine checkups.
 - Provides preventive care recommendations.
 
-### Chat Agent
+### 5. Chat Agent
 - Answers healthcare-related questions.
 - Provides AI-powered assistance.
 
-### History Agent
+### 6. History Agent
 - Stores patient records.
 - Displays previous health analyses.
 
-# 🏗️ System Architecture
+## 🏗️ System Architecture
 
+```text
+          Patient Information
+                  |
+                  v
+          Data Preprocessing
+                  |
+                  v
+       Machine Learning Prediction
+                  |
+                  v
+            Risk Probability
+                  |
+          +-------+--------+
+          |       |        |
+          v       v        v
+       Medical Lifestyle Reminder
+        Agent   Agent     Agent
+          |       |        |
+          +-------+--------+
+                  |
+                  v
+           AI Health Guardian
+                  |
+          +-------+--------+
+          |       |        |
+          v       v        v
+        Reports History   Chat
 ```
-Patient Information
-        │
-        ▼
-Data Preprocessing
-        │
-        ▼
-Machine Learning Prediction
-        │
-        ▼
-Risk Probability
-        │
- ┌──────┼─────────┐
- ▼      ▼         ▼
-Medical Lifestyle Reminder
- Agent    Agent     Agent
-   │        │         │
-   └────────┴─────────┘
-            │
-            ▼
- AI Health Guardian
-            │
-    ┌───────┼────────┐
-    ▼       ▼        ▼
- Reports History Chat
-```
 
-# 💻 Technology Stack
+## 💻 Technology Stack
 
-## Frontend
+### Frontend
 - Streamlit
 - Streamlit Lottie
 
-## Machine Learning
+### Machine Learning
 - Scikit-learn
 - NumPy
 - Pandas
 - Joblib
 
-## AI Platform
+### AI Platform
 - IBM watsonx.ai
 - Meta Llama 3.3 70B Instruct
 
-## Visualization
+### Visualization
 - Plotly
 
-## Report Generation
+### Report Generation
 - FPDF
 
-# 📂 Project Structure
+## 📂 Project Structure
 
-```
-AI-Health-Guardian/
+```text
+Health_Guardian_Agentic_AI/
 │
 ├── agents/
 │   ├── health_agent.py
@@ -150,67 +154,81 @@ AI-Health-Guardian/
 ├── app.py
 ├── requirements.txt
 ├── README.md
-└── .env
+└── .gitignore
 ```
 
-# ⚙️ Installation
+## ⚙️ Installation
 
-Clone the repository
+### 1. Clone the Repository
+
 ```bash
-git clone https://github.com/yourusername/AI-Health-Guardian.git
+git clone https://github.com/RaparthiBhavyaDeepikaRani1313/Health_Guardian_Agentic_AI.git
 ```
-Move into the project directory
+
+### 2. Navigate to the Project Directory
+
 ```bash
-cd AI-Health-Guardian
+cd Health_Guardian_Agentic_AI
 ```
-Create a virtual environment
+
+### 3. Create a Virtual Environment
+
 ```bash
 python -m venv venv
 ```
-Activate the virtual environment
-### Windows
+
+### 4. Activate the Virtual Environment
+
+**Windows:**
+
 ```bash
 venv\Scripts\activate
 ```
-### Linux / macOS
+
+**Linux / macOS:**
+
 ```bash
 source venv/bin/activate
 ```
-Install dependencies
+
+### 5. Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-# 🔑 Environment Variables
+## 🔑 Environment Variables
 
-Create a `.env` file.
+Create a `.env` file in the project root directory and configure the following credentials:
 
 ```text
 IBM_API_KEY=your_api_key
-
 IBM_PROJECT_ID=your_project_id
-
 IBM_URL=https://us-south.ml.cloud.ibm.com
 ```
-# ▶️ Run the Application
+
+**Important:** Replace the placeholder values with your actual IBM watsonx.ai credentials. Never upload your `.env` file or expose API keys and other sensitive credentials on GitHub.
+
+## ▶️ Run the Application
+
+Start the Streamlit application using:
 
 ```bash
 streamlit run app.py
 ```
 
-# 📊 Workflow
+## 📊 Workflow
 
 1. Enter patient information.
 2. Machine Learning predicts diabetes risk.
 3. IBM watsonx.ai generates medical reasoning.
-4. Lifestyle agent creates a personalized health plan.
-5. Reminder agent provides preventive recommendations.
-6. PDF report is generated.
+4. Lifestyle Agent creates a personalized health plan.
+5. Reminder Agent provides preventive recommendations.
+6. A PDF health report is generated.
 7. Patient history is stored.
-8. AI Health Chat answers healthcare questions.
-   
+8. AI Health Chat answers healthcare-related questions.
 
-# 🌟 Key Highlights
+## 🌟 Key Highlights
 
 - Agentic AI Healthcare System
 - Explainable AI Predictions
@@ -218,8 +236,9 @@ streamlit run app.py
 - Personalized Health Guidance
 - Professional Medical Reports
 - Interactive Healthcare Assistant
+- Multi-Agent Architecture
 
-# 🔮 Future Scope
+## 🔮 Future Scope
 
 - Integration with wearable IoT devices.
 - Real-time patient monitoring.
@@ -227,7 +246,7 @@ streamlit run app.py
 - Doctor–patient teleconsultation support.
 - Cloud deployment with secure authentication.
 
-# 👩‍💻 Developed By
+## 👩‍💻 Developed By
 
 **Raparthi Bhavya Deepika Rani**
 
@@ -235,7 +254,7 @@ B.Tech – Computer Science & Engineering
 
 Anil Neerukonda Institute of Technology & Sciences
 
-# 🙏 Acknowledgements
+## 🙏 Acknowledgements
 
 - IBM SkillsBuild
 - IBM watsonx.ai
@@ -243,7 +262,7 @@ Anil Neerukonda Institute of Technology & Sciences
 - Streamlit
 - Meta Llama 3.3 Foundation Model
 
-# 📜 License
+## 📜 License
 
 This project is developed for educational and research purposes.
 
